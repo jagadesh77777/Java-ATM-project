@@ -71,5 +71,4 @@ PIN: "1234"
 
 Kalisetti Jagadeshwar Rao
 
-Java Development Internship Project – Oasis Infobyte
 
